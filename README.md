@@ -1,4 +1,4 @@
-# MealWitch — Full-Stack Food Ordering Web Application (Capstone Project)
+# MealWitch — Full-Stack Food Ordering Web Application (https://mealwitch.vercel.app/)
 
 **MealWitch** is a second-year full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) capstone project with a DoorDash-style landing page, **role-separated portals** for **Customers** and **Sellers**, a live food menu, persistent cart, order checkout, and a kitchen management dashboard.
 
