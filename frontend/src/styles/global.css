@@ -272,7 +272,7 @@ img {
 }
 
 .landing-nav {
-  background: var(--primary);
+  background: #9c3a2e;
   color: #fff;
 }
 
@@ -349,7 +349,7 @@ img {
 .landing-hero {
   position: relative;
   overflow: hidden;
-  background: var(--primary);
+  background: #46362b;
   color: #fff;
   padding: 34px 22px 92px;
 }

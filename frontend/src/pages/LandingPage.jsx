@@ -5,7 +5,6 @@ import {
   ChefHat,
   Search,
   ShieldCheck,
-  Sparkles,
   Star,
   Store,
   Timer,
@@ -168,9 +167,6 @@ export default function LandingPage() {
       <section className="landing-hero">
         <div className="landing-hero-inner">
           <div className="landing-hero-copy">
-            <span className="landing-kicker">
-              <Sparkles size={14} /> Local kitchens, delivered hot
-            </span>
             <h1 className="landing-title">
               Restaurants and more, delivered to your door
             </h1>
