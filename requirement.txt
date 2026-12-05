@@ -1,0 +1,26 @@
+# MealWitch — System & Package Requirements
+
+## System Prerequisites
+- Node.js >= 20.x (tested on v24.21.0)
+- npm >= 10.x (tested on v11.19.0)
+- MongoDB >= 7.0 (local mongod service or MongoDB Atlas URI)
+
+## Backend Dependencies (backend/package.json)
+bcryptjs==2.4.3
+cors==2.8.5
+dotenv==16.4.7
+express==4.21.2
+jsonwebtoken==9.0.2
+mongoose==8.9.5
+multer==1.4.5-lts.1
+
+## Frontend Dependencies (frontend/package.json)
+axios==1.7.9
+lucide-react==0.469.0
+react==18.3.1
+react-dom==18.3.1
+react-router-dom==6.28.1
+
+## Frontend Dev Dependencies (frontend/package.json)
+@vitejs/plugin-react==4.3.4
+vite==6.0.7
